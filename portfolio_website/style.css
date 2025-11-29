@@ -1,0 +1,318 @@
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #000000;
+    line-height: 1.7;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #000000;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    margin-right: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #b5b5b5;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* ===== HOME ===== */
+#home button#see-work-btn {
+    margin-top: 20px;
+    padding: 14px 28px;
+    font-size: 18px;
+    font-weight: 600;
+    background: #000;
+    color: #fff;
+    border: 2px solid #000;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#home button#see-work-btn:hover {
+    background: #fff;
+    color: #000;
+    border: 2px solid #000;
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* ===== ABOUT ===== */
+#about img {
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+#about p {
+    max-width: 700px;
+    margin: 30px auto;
+    font-size: 18px;
+}
+
+/* ===== SKILLS ===== */
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px;        
+    transition: transform 0.3s ease;
+}
+
+.skill img {
+    width: 70px;          
+    height: 70px;
+    padding: 8px;
+    background: #f2f2f2;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    object-fit: contain;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.skill:hover img {
+    transform: translateY(-5px) scale(1.15);
+    background: #e8e8e8;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+.skill p {
+    margin-top: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* ===== SKILLS RESPONSIVE ===== */
+@media (max-width: 992px) {
+    .skill {
+        width: 90px;
+    }
+    .skill img {
+        width: 60px;
+        height: 60px;
+        padding: 6px;
+    }
+    .skills-grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .skill {
+        width: 80px;
+    }
+    .skill img {
+        width: 50px;
+        height: 50px;
+        padding: 5px;
+    }
+    .skills-grid {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skill {
+        width: 70px;
+    }
+    .skill img {
+        width: 45px;
+        height: 45px;
+        padding: 4px;
+    }
+    .skills-grid {
+        gap: 12px;
+    }
+}
+
+/* ===== PROJECTS ===== */
+.projects-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.project {
+    width: 280px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.project h3 {
+    margin: 10px 0 6px 0;
+    font-size: 18px;
+}
+
+.project p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.project a {
+    text-decoration: none;
+    color: #fff;
+    background: #000;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.project a:hover {
+    background: #333;
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        gap: 20px;
+    }
+
+    .project {
+        width: 220px;
+    }
+}
+
+@media (max-width: 480px) {
+    .project {
+        width: 100%;
+    }
+}
+
+
+/* ===== CONTACT FORM ===== */
+form {
+    max-width: 550px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #333333;
+    outline: none;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background: #333333;
+}
+
+/* ===== CONTACT SOCIAL LINKS ===== */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.social-btn {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    border-radius: 50%;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.social-btn img {
+    width: 22px;
+    height: 22px;
+    filter: invert(100%); /* makes icon white on black background */
+}
+
+.social-btn:hover {
+    transform: translateY(-3px) scale(1.1);
+    background: #333;
+}
+
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 25px;
+    color: #000000;
+    font-weight: 600;
+    border-top: 2px solid #000;
+}

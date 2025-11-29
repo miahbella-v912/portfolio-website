@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- nav -->
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+  <!-- home -->
+<section id="home">
+    <h1>Chrisza Miahbella R. Valencia</h1>
+    <p>1st Year Computer Science</p>
+    <button id="see-work-btn">See My Work</button>
+</section>
+
+    <!-- about -->
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="images/id pic.png" alt="My Photo" width="250">
+        <p>
+            I am currently a Computer Science student specialized in Software Engineering, striving to excel in the Web Development field.
+            "Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."
+            -Patrick Mckenzie
+        </p>
+    </section>
+
+    <!-- skills -->
+   <section id="skills" class="skills-section">
+    <h2>Soft Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML Logo">
+            <p>HTML</p>
+        </div>
+
+        <div class="skill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo">
+            <p>CSS</p>
+        </div>
+
+        <div class="skill">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo">
+            <p>Python</p>
+        </div>
+
+        <div class="skill">
+            <img src="images/canva.png" alt="Python Logo">
+            <p>Canva Editing</p>
+        </div>
+
+        <div class="skill">
+            <img src="https://n8n.io/favicon-32x32.png" alt="n8n Logo">
+            <p>n8n</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- projects -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+
+        <!-- Project 1: Pygame -->
+        <div class="project">
+            <img src="images/pygame.png" alt="Pygame Project Screenshot">
+            <h3>Beast Boy Flappy Game</h3>
+            <p>A fun Pygame project inspired by Flappy Bird, featuring Beast Boy as the main character. Users control him to dodge obstacles using the spacebar.</p>
+            <a href="https://drive.google.com/drive/folders/1hF7xXZDs7kZV_rUfT2MkUMJwtgILx3qu?fbclid=IwY2xjawOXhgFleHRuA2FlbQIxMQBzcnRjBmFwcF9pZAEwAAEeaL0me_GwUzu7EVZB5xPDs8hCj80hI8X9IN1Jd4Ij6VrMTzMeNDkRelNPgtU_aem_M4kvvqTU3Wlx77fReZwipA" target="_blank">View Project</a>
+        </div>
+
+        <!-- Project 2: Journal Portfolio -->
+        <div class="project">
+            <img src="images/portfolio.png" alt="Journo Portfolio Screenshot">
+            <h3>Journal Portfolio</h3>
+            <p>A simple portfolio showcasing experiences and skills, designed with Journo Portfolio for easy navigation and readability.</p>
+            <a href="https://miahbellavalencia.journoportfolio.com/" target="_blank">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <label>Name:</label><br>
+            <input type="text" placeholder="Your name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Your email"><br><br>
+
+            <label>Message:</label><br>
+            <textarea rows="4" placeholder="Write your message here..."></textarea><br><br>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    <!-- Social links -->
+<div class="social-links">
+    <a href="https://www.facebook.com/miahbellavalencia" target="_blank" class="social-btn">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook">
+    </a>
+    <a href="https://www.instagram.com/06miah/" target="_blank" class="social-btn">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram">
+    </a>
+    <a href="mailto:miiahvalenciia@gmail.com" class="social-btn">
+        <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email">
+    </a>
+</div>
+
+
+    <!-- footer -->
+    <footer>
+        <p>© 2025 Miah Valencia. All Rights Reserved.</p>
+    </footer>
+<script>
+document.getElementById('see-work-btn').addEventListener('click', function() {
+    document.getElementById('projects').scrollIntoView({ behavior: 'smooth' });
+});
+</script>
+
+</body>
+</html>
